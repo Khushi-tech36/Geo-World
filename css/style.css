@@ -1,0 +1,443 @@
+*  {
+   margin: 0;  padding: 0;  box-sizing: border-box;
+}
+ body  {
+   font-family: Arial, sans-serif;  background: #f4f7fb;  color: #172b4d;
+}
+ header, footer  {
+   background: #102a43;  color: white;  text-align: center;  padding: 25px;
+}
+ header h1  {
+   font-size: 35px;  margin-bottom: 8px;
+}
+ nav  {
+   display: flex;  justify-content: center;  gap: 25px;  margin-top: 25px;  flex-wrap: wrap;
+}
+ nav a  {
+   color: white;  text-decoration: none;  font-size: 16px;
+}
+ nav a:hover  {
+   color: #55c2ff;
+}
+ footer  {
+   padding: 20px;
+}
+ .hero  {
+   min-height: 600px;  background: linear-gradient(120deg, #061526, #102f4d, #071b30);  display: flex;  align-items: center;  justify-content: space-around;  padding: 70px 8%;  overflow: hidden;  color: white;
+}
+ .hero-content  {
+   max-width: 550px;
+}
+ .tag  {
+   color: #55caff;  letter-spacing: 4px;  font-size: 12px;
+}
+ .hero h2  {
+   color: white;  font-size: 55px;  line-height: 1.2;  margin: 25px 0;
+}
+ .hero h2 span  {
+   color: #50c5ff;
+}
+ .hero p  {
+   color: #d5e5f2;  line-height: 1.8;  font-size: 17px;  margin-bottom: 30px;
+}
+ .btn  {
+   display: inline-block;  background: #102a43;  color: white;  padding: 13px 28px;  text-decoration: none;  border-radius: 6px;
+}
+ .btn:hover  {
+   background: #246b9e;
+}
+ .earth-visual  {
+   width: 400px;  height: 400px;  position: relative;  display: flex;  align-items: center;  justify-content: center;
+}
+ .earth  {
+   font-size: 230px;  filter: drop-shadow(0 0 35px #2389c7);  animation: float 4s ease-in-out infinite;
+}
+ .orbit  {
+   position: absolute;  width: 350px;  height: 350px;  border: 1px solid #399bc7;  border-radius: 50%;
+}
+ .orbit-one  {
+   transform: rotateX(65deg);
+}
+ .orbit-two  {
+   transform: rotateY(65deg);
+}
+ .earth-label  {
+   position: absolute;  bottom: -10px;  text-align: center;
+}
+ .earth-label span  {
+   color: #55caff;  font-size: 25px;
+}
+ .earth-label p  {
+   color: #d5e5f2;  font-size: 11px;  letter-spacing: 3px;  margin-top: 10px;
+}
+ @keyframes float  {
+   0%, 100%  {
+   transform: translateY(0);
+}
+ 50%  {
+   transform: translateY(-18px);
+}
+}
+ .welcome  {
+   text-align: center;  padding: 60px 20px;
+}
+ .welcome h2  {
+   margin-bottom: 20px;
+}
+ .world-explorer, .continent-page  {
+   background: #081b2d;  color: white;
+}
+ .world-explorer  {
+   padding: 90px 7%;
+}
+ .section-heading, .continent-intro, .country-intro, .ocean-intro, .facts-intro, .quiz-intro  {
+   text-align: center;
+}
+ .section-heading  {
+   margin-bottom: 45px;
+}
+ .section-heading > span, .continent-intro > span, .country-intro > span, .ocean-intro > span, .facts-intro > span, .quiz-intro > span, .fact-card > span  {
+   color: #55caff;  letter-spacing: 3px;  font-size: 12px;
+}
+ .section-heading h2  {
+   font-size: 40px;  margin: 18px 0;
+}
+ .section-heading h2 span, .continent-intro h2 span, .country-intro h2 span, .ocean-intro h2 span, .facts-intro h2 span, .quiz-intro h2 span  {
+   color: #55caff;
+}
+ .section-heading p, .continent-intro p, .country-intro p, .ocean-intro p, .facts-intro p, .quiz-intro p  {
+   color: #b7c9d9;  line-height: 1.8;
+}
+ .world-map  {
+   position: relative;  max-width: 1050px;  margin: 0 auto 100px;  overflow: hidden;  border: 1px solid #285675;  border-radius: 15px;  box-shadow: 0 0 35px #07508055;
+}
+ .world-map img  {
+   width: 100%;  display: block;
+}
+ .map-caption  {
+   position: absolute;  bottom: 0;  width: 100%;  padding: 25px;  background: linear-gradient(transparent, #061526);
+}
+ .map-caption span  {
+   color: #55caff;  letter-spacing: 3px;  font-size: 13px;
+}
+ .map-caption p  {
+   margin-top: 8px;  font-size: 20px;
+}
+ .continent-heading  {
+   margin-bottom: 40px;
+}
+ .continent-grid  {
+   display: grid;  grid-template-columns: repeat(3, 1fr);  gap: 25px;  max-width: 1100px;  margin: auto;
+}
+ .continent-card, .country-card, .ocean-card, .fact-card  {
+   border-radius: 14px;  transition: 0.3s;
+}
+ .continent-card  {
+   background: #102a43;  padding: 30px;  border: 1px solid #244967;
+}
+ .continent-card:hover, .country-card:hover, .ocean-card:hover, .fact-card:hover  {
+   transform: translateY(-7px);  border-color: #55caff;  box-shadow: 0 8px 25px #007bb555;
+}
+ .continent-icon  {
+   font-size: 40px;  margin-bottom: 18px;
+}
+ .continent-card h3  {
+   font-size: 23px;  margin-bottom: 12px;
+}
+ .continent-card p  {
+   color: #b7c9d9;  line-height: 1.7;  min-height: 75px;
+}
+ .continent-card a  {
+   display: inline-block;  color: #55caff;  text-decoration: none;  margin-top: 15px;  font-weight: bold;
+}
+ .continent-card a:hover  {
+   color: white;
+}
+ .continent-page  {
+   padding: 70px 8%;
+}
+ .continent-intro  {
+   padding: 40px 0 70px;
+}
+ .continent-intro span  {
+   letter-spacing: 4px;
+}
+ .continent-intro h2  {
+   font-size: 45px;  margin: 20px;
+}
+ .continent-detail  {
+   position: relative;  background: linear-gradient(120deg, #102a43, #163e5b);  padding: 40px;  margin: 30px auto;  max-width: 1000px;  border-radius: 15px;  border: 1px solid #285675;  transition: 0.3s;  scroll-margin-top: 30px;
+}
+ .continent-detail:hover  {
+   transform: translateY(-5px);  border-color: #55caff;  box-shadow: 0 8px 25px #007bb533;
+}
+ .continent-number  {
+   color: #55caff;  font-size: 45px;  font-weight: bold;  opacity: 0.6;
+}
+ .continent-detail h2  {
+   font-size: 32px;  margin: 15px 0;
+}
+ .continent-detail h3  {
+   color: #55caff;  margin-bottom: 18px;
+}
+ .continent-detail p, .continent-detail ul  {
+   color: #d0dfeb;  line-height: 1.8;
+}
+ .continent-detail p  {
+   margin-bottom: 20px;
+}
+ .continent-detail ul  {
+   padding-left: 25px;
+}
+ .country-page  {
+   background: #081b2d;  color: white;  min-height: 600px;  padding: 70px 8%;
+}
+ .country-intro  {
+   margin-bottom: 60px;
+}
+ .country-intro h2  {
+   color: white;  font-size: 42px;  margin: 20px;
+}
+ .country-intro p  {
+   margin-bottom: 30px;
+}
+ #searchCountry  {
+   width: 60%;  padding: 15px;  border-radius: 8px;  border: 1px solid #55caff;  font-size: 16px;  outline: none;
+}
+ .country-grid  {
+   display: grid;  grid-template-columns: repeat(3, 1fr);  gap: 25px;
+}
+ .country-card  {
+   background: #102a43;  color: white;  padding: 30px;  border: 1px solid #285675;
+}
+ .country-card h2  {
+   color: white;  margin-bottom: 20px;
+}
+ .country-card p  {
+   color: #c5d8e8;  line-height: 2;
+}
+ .ocean-page  {
+   background: #061a2b;  color: white;  padding: 70px 8%;  min-height: 600px;
+}
+ .ocean-intro  {
+   margin-bottom: 55px;
+}
+ .ocean-intro span  {
+   font-size: 13px;  letter-spacing: 4px;
+}
+ .ocean-intro h2  {
+   font-size: 45px;  margin: 20px;
+}
+ .ocean-highlight, .earth-fact  {
+   background: linear-gradient(120deg, #075078, #102a43);  padding: 40px;  border-radius: 15px;  text-align: center;  border: 1px solid #286080;
+}
+ .ocean-highlight  {
+   margin-bottom: 55px;  border-color: #267ba5;
+}
+ .ocean-highlight h2  {
+   margin-bottom: 18px;  font-size: 28px;
+}
+ .ocean-highlight p, .earth-fact p  {
+   color: #d1e7f5;  line-height: 1.8;
+}
+ .ocean-grid  {
+   display: grid;  grid-template-columns: repeat(2, 1fr);  gap: 25px;
+}
+ .ocean-card, .fact-card  {
+   background: linear-gradient(145deg, #103b59, #102a43);  border: 1px solid #286080;
+}
+ .ocean-card  {
+   padding: 30px;  border-radius: 15px;  border-color: #286080;
+}
+ .ocean-card:hover  {
+   box-shadow: 0 8px 25px #0088bb44;
+}
+ .ocean-icon  {
+   font-size: 38px;  margin-bottom: 15px;
+}
+ .ocean-card h2  {
+   font-size: 25px;  margin-bottom: 12px;
+}
+ .ocean-label  {
+   color: #55caff;  font-size: 11px;  letter-spacing: 2px;
+}
+ .ocean-card > p  {
+   color: #c3d8e8;  line-height: 1.8;  margin: 20px 0;
+}
+ .ocean-info  {
+   border-top: 1px solid #38627b;  padding-top: 15px;
+}
+ .ocean-info p  {
+   color: #d5e5f2;  line-height: 2;  font-size: 14px;
+}
+ .ocean-fact  {
+   margin-top: 65px;  background: #102a43;
+}
+ .ocean-fact span, .earth-fact span  {
+   color: #55caff;  letter-spacing: 3px;  font-size: 12px;
+}
+ .ocean-fact h2, .earth-fact h2  {
+   margin: 15px 0;  font-size: 30px;
+}
+ .facts-page  {
+   background: #061a2b;  color: white;  padding: 70px 8%;  min-height: 600px;
+}
+ .facts-intro  {
+   margin-bottom: 55px;
+}
+ .facts-intro h2  {
+   font-size: 42px;  margin: 20px;
+}
+ .facts-grid  {
+   display: grid;  grid-template-columns: repeat(3, 1fr);  gap: 25px;
+}
+ .fact-card  {
+   padding: 30px;  border-radius: 15px;
+}
+ .fact-icon  {
+   font-size: 40px;  margin-bottom: 20px;
+}
+ .fact-card h2  {
+   margin: 18px 0;  font-size: 23px;
+}
+ .fact-card p  {
+   color: #c3d8e8;  line-height: 1.8;  min-height: 90px;
+}
+ .fact-card h3  {
+   color: #55caff;  margin-top: 20px;  font-size: 17px;
+}
+ .earth-fact  {
+   margin-top: 60px;
+}
+ .earth-fact h2  {
+   margin: 20px 0;
+}
+ .quiz-page  {
+   background: #061a2b;  color: white;  padding: 65px 8%;  min-height: 650px;
+}
+ .quiz-intro  {
+   margin-bottom: 45px;
+}
+ .quiz-intro h2  {
+   font-size: 42px;  margin: 20px;
+}
+ .quiz-box, .result-box  {
+   max-width: 750px;  margin: auto;  background: linear-gradient(145deg, #103b59, #102a43);  border: 1px solid #286080;  border-radius: 18px;
+}
+ .quiz-box  {
+   padding: 40px;
+}
+ .quiz-top  {
+   display: flex;  justify-content: space-between;  color: #55caff;  margin-bottom: 20px;
+}
+ .progress-container  {
+   height: 8px;  background: #29465b;  border-radius: 10px;  margin-bottom: 30px;  overflow: hidden;
+}
+ #progress-bar  {
+   width: 0%;  height: 100%;  background: #55caff;  transition: 0.3s;
+}
+ .quiz-box h2  {
+   font-size: 24px;  margin-bottom: 25px;
+}
+ .options-container  {
+   display: grid;  gap: 15px;
+}
+ .option-btn  {
+   padding: 15px;  background: #183c56;  color: white;  border: 1px solid #47718c;  border-radius: 8px;  cursor: pointer;  text-align: left;  font-size: 16px;
+}
+ .option-btn:hover:not(:disabled)  {
+   background: #24658b;
+}
+ .option-btn.correct  {
+   background: #176b50;  border-color: #4ee0a1;
+}
+ .option-btn.wrong  {
+   background: #8a3434;  border-color: #ff7777;
+}
+ .option-btn:disabled  {
+   cursor: default;
+}
+ #feedback  {
+   margin: 20px 0;  font-weight: bold;  color: #55caff;
+}
+ #next-btn, .result-box button  {
+   background: #1686b8;  color: white;  padding: 13px 25px;  border: none;  border-radius: 7px;  font-size: 16px;  cursor: pointer;
+}
+ #next-btn:disabled  {
+   opacity: 0.5;  cursor: not-allowed;
+}
+ #next-btn:hover:not(:disabled), .result-box button:hover  {
+   background: #246b9e;
+}
+ .result-box  {
+   display: none;  padding: 45px;  border-color: #55caff;  text-align: center;
+}
+ .result-icon  {
+   font-size: 60px;
+}
+ .result-box h2  {
+   font-size: 32px;  margin: 20px 0;
+}
+ .result-box p  {
+   color: #c5dbea;  margin: 15px 0;  line-height: 1.7;
+}
+ @media (max-width: 768px)  {
+   .hero  {
+   flex-direction: column;  text-align: center;  padding: 60px 20px;
+}
+ .hero h2  {
+   font-size: 38px;
+}
+ .earth-visual  {
+   transform: scale(0.8);
+}
+ .continent-grid, .country-grid, .facts-grid  {
+   grid-template-columns: repeat(2, 1fr);
+}
+ .section-heading h2  {
+   font-size: 30px;
+}
+ .ocean-grid  {
+   grid-template-columns: 1fr;
+}
+ .ocean-intro h2  {
+   font-size: 34px;
+}
+ .ocean-highlight  {
+   padding: 25px;
+}
+}
+ @media (max-width: 600px)  {
+   .continent-page  {
+   padding: 35px 15px;
+}
+ .continent-intro h2  {
+   font-size: 32px;
+}
+ .continent-detail  {
+   padding: 25px;
+}
+ .quiz-box  {
+   padding: 22px;
+}
+ .quiz-intro h2  {
+   font-size: 32px;
+}
+ .quiz-box h2  {
+   font-size: 20px;
+}
+}
+ @media (max-width: 480px)  {
+   .continent-grid, .country-grid, .facts-grid  {
+   grid-template-columns: 1fr;
+}
+ .country-grid #searchCountry  {
+   width: 100%;
+}
+ #searchCountry  {
+   width: 100%;
+}
+ .facts-intro h2  {
+   font-size: 32px;
+}
+}

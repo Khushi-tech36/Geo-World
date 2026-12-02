@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geography Quiz | GEO WORLD</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>🌍 GEO WORLD</h1>
+    <p>Explore Beyond Boundaries</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="continents.html">Continents</a>
+        <a href="countries.html">Countries</a>
+        <a href="oceans.html">Oceans</a>
+        <a href="facts.html">Facts</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+</header>
+<main class="quiz-page">
+    <section class="quiz-intro">
+        <span>TEST YOUR KNOWLEDGE</span>
+        <h2>Geography <span>Challenge</span></h2>
+        <p>
+            Explore your geographical knowledge
+            and discover how much you know about Earth.
+        </p>
+    </section>
+    <section class="quiz-box">
+        <div class="quiz-top">
+            <span id="question-number">Question 1 of 8</span>
+            <span id="score">Score: 0</span>
+        </div>
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+        <h2 id="question">
+            Loading question...
+        </h2>
+        <div id="options" class="options-container"></div>
+        <p id="feedback"></p>
+        <button id="next-btn" onclick="nextQuestion()" disabled>
+            Next Question →
+        </button>
+    </section>
+    <section id="result-box" class="result-box">
+        <div class="result-icon">🏆</div>
+        <h2>Quiz Completed!</h2>
+        <p id="final-score"></p>
+        <p id="result-message"></p>
+        <button onclick="restartQuiz()">
+            Play Again
+        </button>
+    </section>
+</main>
+<footer>
+    <p>© 2026 GEO WORLD | Created by Khushi Rathore</p>
+</footer>
+<script>
+const questions = [
+{
+    question: "Which is the largest continent?",
+    options: ["Africa", "Asia", "Europe", "Australia"],
+    answer: "Asia"
+},
+{
+    question: "What is the capital of Japan?",
+    options: ["Beijing", "Seoul", "Tokyo", "Bangkok"],
+    answer: "Tokyo"
+},
+{
+    question: "Which is the largest ocean?",
+    options: ["Atlantic", "Indian", "Arctic", "Pacific"],
+    answer: "Pacific"
+},
+{
+    question: "Which is the highest mountain in the world above sea level?",
+    options: ["K2", "Mount Everest", "Kilimanjaro", "Kanchenjunga"],
+    answer: "Mount Everest"
+},
+{
+    question: "Which desert is located in Africa?",
+    options: ["Gobi", "Thar", "Sahara", "Arabian"],
+    answer: "Sahara"
+},
+{
+    question: "Which river flows through Egypt?",
+    options: ["Amazon", "Nile", "Ganga", "Yangtze"],
+    answer: "Nile"
+},
+{
+    question: "Which is the smallest ocean?",
+    options: ["Pacific", "Indian", "Arctic", "Atlantic"],
+    answer: "Arctic"
+},
+{
+    question: "Which continent is known as the frozen continent?",
+    options: ["Europe", "Antarctica", "Asia", "Africa"],
+    answer: "Antarctica"
+}
+];
+let currentQuestion = 0;
+let totalScore = 0;
+let answered = false;
+function loadQuestion() {
+    answered = false;
+    let q = questions[currentQuestion];
+    document.getElementById("question-number").innerText =
+        "Question " + (currentQuestion + 1) + " of " + questions.length;
+    document.getElementById("score").innerText =
+        "Score: " + totalScore;
+    document.getElementById("question").innerText = q.question;
+    document.getElementById("feedback").innerText = "";
+    document.getElementById("next-btn").disabled = true;
+    document.getElementById("progress-bar").style.width =
+        ((currentQuestion) / questions.length * 100) + "%";
+    let optionsHTML = "";
+    q.options.forEach(function(option) {
+        optionsHTML +=
+            '<button class="option-btn" onclick="checkAnswer(this)">' +
+            option +
+            '</button>';
+    });
+    document.getElementById("options").innerHTML = optionsHTML;
+}
+function checkAnswer(button) {
+    if (answered) {
+        return;
+    }
+    answered = true;
+    let correctAnswer = questions[currentQuestion].answer;
+    let buttons = document.querySelectorAll(".option-btn");
+    buttons.forEach(function(btn) {
+        btn.disabled = true;
+        if (btn.innerText === correctAnswer) {
+            btn.classList.add("correct");
+        }
+    });
+    if (button.innerText === correctAnswer) {
+        totalScore++;
+        document.getElementById("feedback").innerText =
+            "Correct! Well done!";
+    } else {
+        button.classList.add("wrong");
+        document.getElementById("feedback").innerText =
+            "Incorrect! Correct answer: " + correctAnswer;
+    }
+    document.getElementById("score").innerText =
+        "Score: " + totalScore;
+    document.getElementById("next-btn").disabled = false;
+}
+function nextQuestion() {
+    currentQuestion++;
+    if (currentQuestion < questions.length) {
+        loadQuestion();
+    } else {
+        showResult();
+    }
+}
+function showResult() {
+    document.querySelector(".quiz-box").style.display = "none";
+    document.getElementById("result-box").style.display = "block";
+    document.getElementById("progress-bar").style.width = "100%";
+    document.getElementById("final-score").innerText =
+        "Your Score: " + totalScore + " / " + questions.length;
+    if (totalScore >= 6) {
+        document.getElementById("result-message").innerText =
+            "Excellent! You are a geography expert!";
+    } else if (totalScore >= 4) {
+        document.getElementById("result-message").innerText =
+            "Good job! Keep exploring and learning.";
+    } else {
+        document.getElementById("result-message").innerText =
+            "Keep learning! You can improve your score.";
+    }
+}
+function restartQuiz() {
+    currentQuestion = 0;
+    totalScore = 0;
+    document.querySelector(".quiz-box").style.display = "block";
+    document.getElementById("result-box").style.display = "none";
+    loadQuestion();
+}
+loadQuestion();
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<geography>
+    <continent>
+        <name>Asia</name>
+        <heading>The Largest Continent</heading>
+        <description>Asia is the largest and most populous continent. It is home to Mount Everest and diverse landscapes.</description>
+        <facts>
+            <fact>Highest Peak: Mount Everest</fact>
+            <fact>Famous River: Yangtze River</fact>
+            <fact>Major Desert: Gobi Desert</fact>
+            <fact>Largest Country by Area: Russia</fact>
+        </facts>
+    </continent>
+    <continent>
+        <name>Africa</name>
+        <heading>The Continent of Diversity</heading>
+        <description>Africa is famous for its diverse wildlife, enormous deserts and rich natural resources.</description>
+        <facts>
+            <fact>Highest Peak: Mount Kilimanjaro</fact>
+            <fact>Famous River: Nile River</fact>
+            <fact>Major Desert: Sahara Desert</fact>
+            <fact>Largest Country by Area: Algeria</fact>
+        </facts>
+    </continent>
+    <continent>
+        <name>North America</name>
+        <heading>A Land of Natural Wonders</heading>
+        <description>North America contains mountains, forests, grasslands and vast lakes.</description>
+        <facts>
+            <fact>Highest Peak: Denali</fact>
+            <fact>Famous River: Mississippi River</fact>
+            <fact>Major Desert: Chihuahuan Desert</fact>
+            <fact>Largest Country by Area: Canada</fact>
+        </facts>
+    </continent>
+    <continent>
+        <name>South America</name>
+        <heading>Home of the Amazon</heading>
+        <description>South America is known for the Amazon Rainforest and the Andes Mountains.</description>
+        <facts>
+            <fact>Highest Peak: Aconcagua</fact>
+            <fact>Famous River: Amazon River</fact>
+            <fact>Major Desert: Atacama Desert</fact>
+            <fact>Largest Country by Area: Brazil</fact>
+        </facts>
+    </continent>
+    <continent>
+        <name>Antarctica</name>
+        <heading>The Frozen Continent</heading>
+        <description>Antarctica is the coldest continent on Earth and is mainly used for scientific research.</description>
+        <facts>
+            <fact>Highest Peak: Mount Vinson</fact>
+            <fact>Climate: Polar Climate</fact>
+            <fact>Location: Southern Hemisphere</fact>
+            <fact>Special Feature: Antarctic Ice Sheet</fact>
+        </facts>
+    </continent>
+    <continent>
+        <name>Europe</name>
+        <heading>A Continent of History</heading>
+        <description>Europe is known for its historical cities, beautiful landscapes and diverse cultures.</description>
+        <facts>
+            <fact>Highest Peak: Mount Elbrus</fact>
+            <fact>Famous River: Volga River</fact>
+            <fact>Major Mountain Range: Alps</fact>
+            <fact>Largest Country by Area: Russia</fact>
+        </facts>
+    </continent>
+    <continent>
+        <name>Australia</name>
+        <heading>The Island Continent</heading>
+        <description>Australia is famous for its unique wildlife, beautiful beaches and natural landscapes.</description>
+        <facts>
+            <fact>Highest Peak: Mount Kosciuszko</fact>
+            <fact>Famous Landmark: Uluru</fact>
+            <fact>Major Desert: Great Victoria Desert</fact>
+            <fact>Unique Wildlife: Kangaroos and Koalas</fact>
+        </facts>
+    </continent>
+</geography>
